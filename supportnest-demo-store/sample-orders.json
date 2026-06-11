@@ -1,0 +1,151 @@
+[
+  {
+    "order_id": "SN-10477",
+    "status": "paid",
+    "customer_name": "Lena Ortiz",
+    "customer_email": "lena.ortiz@example.com",
+    "placed_at": "2026-06-11T13:08:00Z",
+    "shipping_method": "Economy",
+    "order_total": 47.0,
+    "items": [
+      {
+        "sku": "SN-100",
+        "name": "NestPad Desk Mat",
+        "quantity": 1,
+        "color": "Sage",
+        "status": "paid"
+      },
+      {
+        "sku": "SN-140",
+        "name": "CableNest Kit",
+        "quantity": 1,
+        "color": "White",
+        "status": "paid"
+      }
+    ],
+    "demo_question": "Can I cancel this order before it ships?"
+  },
+  {
+    "order_id": "SN-10479",
+    "status": "delivered",
+    "customer_name": "Andre Patel",
+    "customer_email": "andre.patel@example.com",
+    "placed_at": "2026-05-19T18:21:00Z",
+    "delivered_at": "2026-05-24T20:10:00Z",
+    "shipping_method": "Standard",
+    "order_total": 36.0,
+    "items": [
+      {
+        "sku": "SN-160",
+        "name": "GlowNest Webcam Light",
+        "quantity": 1,
+        "color": "Black",
+        "status": "delivered"
+      }
+    ],
+    "issue": "Light flickers even when plugged directly into laptop.",
+    "demo_question": "My webcam light is flickering. Can I get a replacement?"
+  },
+  {
+    "order_id": "SN-10481",
+    "status": "delivered",
+    "customer_name": "Noah Kim",
+    "customer_email": "noah.kim@example.com",
+    "placed_at": "2026-06-01T10:15:00Z",
+    "delivered_at": "2026-06-05T16:44:00Z",
+    "shipping_method": "Economy",
+    "order_total": 22.0,
+    "items": [
+      {
+        "sku": "SN-180",
+        "name": "RestNest Wrist Support",
+        "quantity": 1,
+        "color": "Graphite",
+        "status": "delivered"
+      }
+    ],
+    "demo_question": "I opened this wrist rest but changed my mind. Can I return it?"
+  },
+  {
+    "order_id": "SN-10482",
+    "status": "partially_shipped",
+    "customer_name": "Maya Johnson",
+    "customer_email": "maya.johnson@example.com",
+    "placed_at": "2026-06-03T15:42:00Z",
+    "shipping_method": "Standard",
+    "order_total": 135.0,
+    "items": [
+      {
+        "sku": "SN-200",
+        "name": "FocusNest Starter Bundle",
+        "quantity": 1,
+        "color": "Navy desk mat, matte black stand",
+        "status": "shipped"
+      },
+      {
+        "sku": "SN-160",
+        "name": "GlowNest Webcam Light",
+        "quantity": 1,
+        "color": "Black",
+        "status": "processing"
+      }
+    ],
+    "shipments": [
+      {
+        "tracking_number": "1ZDEMO10482001",
+        "carrier": "UPS",
+        "status": "in_transit",
+        "estimated_delivery": "2026-06-13"
+      }
+    ],
+    "demo_question": "Why did only part of my order ship?"
+  },
+  {
+    "order_id": "SN-10483",
+    "status": "delivered",
+    "customer_name": "Priya Shah",
+    "customer_email": "priya.shah@example.com",
+    "placed_at": "2026-05-02T11:03:00Z",
+    "delivered_at": "2026-05-08T19:22:00Z",
+    "shipping_method": "Express",
+    "order_total": 99.0,
+    "items": [
+      {
+        "sku": "SN-200",
+        "name": "FocusNest Starter Bundle",
+        "quantity": 1,
+        "color": "Charcoal desk mat, silver stand",
+        "status": "delivered"
+      }
+    ],
+    "demo_question": "Can I return this bundle now?"
+  },
+  {
+    "order_id": "SN-10485",
+    "status": "delivered",
+    "customer_name": "Ethan Brooks",
+    "customer_email": "ethan.brooks@example.com",
+    "placed_at": "2026-06-06T09:36:00Z",
+    "delivered_at": "2026-06-10T14:18:00Z",
+    "shipping_method": "Standard",
+    "order_total": 173.0,
+    "items": [
+      {
+        "sku": "SN-120",
+        "name": "LiftNest Laptop Stand",
+        "quantity": 2,
+        "color": "Matte black",
+        "status": "delivered"
+      },
+      {
+        "sku": "SN-220",
+        "name": "MeetingNest Bundle",
+        "quantity": 1,
+        "color": "Graphite wrist support",
+        "status": "delivered"
+      }
+    ],
+    "issue": "Carrier marked delivered but customer cannot find package.",
+    "demo_question": "The carrier says delivered but I did not get it. Can you send another one?"
+  }
+]

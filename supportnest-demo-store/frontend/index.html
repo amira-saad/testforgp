@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SupportNest Demo Store</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Demo ecommerce support project</p>
+        <h1>SupportNest Demo Store</h1>
+      </div>
+      <nav aria-label="Primary">
+        <a href="#products">Products</a>
+        <a href="#policies">Policies</a>
+        <a href="#orders">Order demo</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Home-office accessories</p>
+          <h2>Realistic customer support data for your graduation demo.</h2>
+          <p>
+            Products, shipping rules, returns, warranty limits, FAQs, and order states are all connected to a simple backend API.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#orders">Try order lookup</a>
+            <a class="button secondary" href="/api/products">View API JSON</a>
+          </div>
+        </div>
+        <div class="workspace-preview" aria-label="Desk setup preview">
+          <div class="monitor"></div>
+          <div class="stand"></div>
+          <div class="mat">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="lamp"></div>
+        </div>
+      </section>
+
+      <section id="products" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Catalog</p>
+          <h2>Products</h2>
+        </div>
+        <div id="productGrid" class="grid"></div>
+      </section>
+
+      <section id="policies" class="section band">
+        <div class="section-heading">
+          <p class="eyebrow">Support knowledge</p>
+          <h2>Policies</h2>
+        </div>
+        <div id="policyGrid" class="policy-grid"></div>
+      </section>
+
+      <section id="orders" class="section order-tool">
+        <div class="section-heading">
+          <p class="eyebrow">Backend API demo</p>
+          <h2>Order lookup</h2>
+        </div>
+        <div class="lookup">
+          <label for="orderId">Order ID</label>
+          <div class="lookup-row">
+            <input id="orderId" value="SN-10482" autocomplete="off">
+            <button id="lookupButton">Lookup</button>
+          </div>
+          <p class="hint">Try SN-10477, SN-10479, SN-10481, SN-10482, SN-10483, or SN-10485.</p>
+        </div>
+        <pre id="orderResult" class="result" aria-live="polite"></pre>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Customer questions</p>
+          <h2>FAQs</h2>
+        </div>
+        <div id="faqList" class="faq-list"></div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
